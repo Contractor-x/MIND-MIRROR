@@ -4,8 +4,8 @@
   "description": "AI-Powered Virtual Therapist with Tavus and ElevenLabs",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "test": "vitest"
   },
